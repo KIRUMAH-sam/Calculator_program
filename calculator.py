@@ -1,4 +1,4 @@
-# Clculator Program
+# Calculator Program
 # Step 1: Ask the user to input the first number
 num1 = float(input("Enter the first number: "))
 # Step 2: Ask the user to input the second number
